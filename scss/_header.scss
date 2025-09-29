@@ -20,7 +20,6 @@
     display: flex;
     justify-content: space-between;
     height: 5.75rem;
-    z-index: 10;
   }
 
   &__logo {
@@ -32,10 +31,10 @@
     &--accent {
       border: 3px solid $color-white;
       @include hover-transition;
+    }
 
-      &:hover {
-        border-color: $color-accent-secondary;
-      }
+    &:hover .header__logo--accent {
+      border-color: $color-accent-secondary;
     }
 
     &--text {
@@ -62,7 +61,7 @@
   }
 
   &__hero {
-    z-index: 10;
+    position: relative;
   }
 
   &__hero-title {
